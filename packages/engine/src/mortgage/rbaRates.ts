@@ -43,26 +43,26 @@ export interface RbaHousingRates {
 }
 
 export const RBA_HOUSING_RATES: RbaHousingRates = {
-  month: "2026-08",
-  published: "2026-10-08",
+  month: "2026-10",
+  published: "2026-12-07",
   source: "Reserve Bank of Australia, Statistical Table F6 Housing Lending Rates",
   url: "https://www.rba.gov.au/statistics/tables/#interest-rates",
   rates: {
     "owner-occupier": {
-      all: { new: 0.0624, outstanding: 0.0621 }, // FLRHOFTA, FLRHOOTA
-      variable: { new: 0.0623, outstanding: 0.0624 }, // FLRHOFVA, FLRHOOVA
-      "fixed-up-to-3-years": { new: 0.0626, outstanding: 0.0561 }, // FLRHOFFA, FLRHOOFA
-      "fixed-over-3-years": { new: 0.0685, outstanding: 0.0615 }, // FLRHOFFB, FLRHOOFB
-      "principal-and-interest": { new: 0.0615, outstanding: 0.0619 }, // FLRHOFP, FLRHOOP
-      "interest-only": { new: 0.0704, outstanding: 0.0685 }, // FLRHOFI, FLRHOOI
+      all: { new: 0.0646, outstanding: 0.0644 }, // FLRHOFTA, FLRHOOTA
+      variable: { new: 0.0646, outstanding: 0.0648 }, // FLRHOFVA, FLRHOOVA
+      "fixed-up-to-3-years": { new: 0.0651, outstanding: 0.0567 }, // FLRHOFFA, FLRHOOFA
+      "fixed-over-3-years": { new: 0.0692, outstanding: 0.0619 }, // FLRHOFFB, FLRHOOFB
+      "principal-and-interest": { new: 0.0638, outstanding: 0.0641 }, // FLRHOFP, FLRHOOP
+      "interest-only": { new: 0.0723, outstanding: 0.0708 }, // FLRHOFI, FLRHOOI
     },
     investor: {
-      all: { new: 0.064, outstanding: 0.0644 }, // FLRHIFTA, FLRHIOTA
-      variable: { new: 0.064, outstanding: 0.0647 }, // FLRHIFVA, FLRHIOVA
-      "fixed-up-to-3-years": { new: 0.0646, outstanding: 0.0574 }, // FLRHIFFA, FLRHIOFA
-      "fixed-over-3-years": { new: 0.0758, outstanding: 0.0653 }, // FLRHIFFB, FLRHIOFB
-      "principal-and-interest": { new: 0.0632, outstanding: 0.0638 }, // FLRHIFP, FLRHIOP
-      "interest-only": { new: 0.0651, outstanding: 0.0657 }, // FLRHIFI, FLRHIOI
+      all: { new: 0.0662, outstanding: 0.0667 }, // FLRHIFTA, FLRHIOTA
+      variable: { new: 0.0662, outstanding: 0.0671 }, // FLRHIFVA, FLRHIOVA
+      "fixed-up-to-3-years": { new: 0.0668, outstanding: 0.0581 }, // FLRHIFFA, FLRHIOFA
+      "fixed-over-3-years": { new: 0.0774, outstanding: 0.0656 }, // FLRHIFFB, FLRHIOFB
+      "principal-and-interest": { new: 0.0653, outstanding: 0.0661 }, // FLRHIFP, FLRHIOP
+      "interest-only": { new: 0.0673, outstanding: 0.0679 }, // FLRHIFI, FLRHIOI
     },
   },
 };

@@ -39,7 +39,9 @@ describe("averageRateHistory", () => {
     const p = averageRateHistory("owner-occupier", "variable", 12);
     expect(p).toHaveLength(13);
     expect(p[12].month).toBe(RBA_HOUSING_RATES.month);
-    expect(p[0].month).toBe("2025-08");
+    const [y, m] = RBA_HOUSING_RATES.month.split("-").map(Number);
+    const yearBefore = `${y - 1}-${String(m).padStart(2, "0")}`;
+    expect(p[0].month).toBe(yearBefore);
   });
 
   it("steps one calendar month at a time across year ends", () => {
