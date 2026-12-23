@@ -5,6 +5,12 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  # Merges made by the Dependabot auto-merge workflow use the built-in token,
+  # and GitHub doesn't start workflows from those, so CI (and the Deploy that
+  # follows it) never ran for them. A weekly run on main picks them up, and
+  # also catches tests that only break as time passes.
+  schedule:
+    - cron: "0 19 * * 1" # Monday 19:00 UTC, Tuesday morning in Australia
 
 # Cancel superseded runs on the same PR or branch.
 concurrency:
