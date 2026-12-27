@@ -149,11 +149,7 @@ export function withholdForPay(
 }
 
 export type WithholdingScale =
-  | "threshold"
-  | "noThreshold"
-  | "foreign"
-  | "fullExemption"
-  | "halfExemption";
+  "threshold" | "noThreshold" | "foreign" | "fullExemption" | "halfExemption";
 
 /** Working holiday makers: the year's earnings through the Schedule 15 rates, spread evenly. */
 export function whmWithholding(

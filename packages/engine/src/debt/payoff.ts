@@ -42,8 +42,7 @@ import type { Cents } from "../money/cents";
 export type DebtStrategy = "avalanche" | "snowball" | "custom" | "minimums";
 
 export type MinimumRule =
-  | { type: "fixed"; amount: Cents }
-  | { type: "percent"; percent: number; floor: Cents }; // percent: 0.02 = 2%
+  { type: "fixed"; amount: Cents } | { type: "percent"; percent: number; floor: Cents }; // percent: 0.02 = 2%
 
 export interface Debt {
   id: string;

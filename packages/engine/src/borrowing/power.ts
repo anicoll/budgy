@@ -350,12 +350,7 @@ export function borrowingRange(input: BorrowingInput): {
 }
 
 export type BorrowingLever =
-  | "close-cards"
-  | "clear-loans"
-  | "rate-down"
-  | "rate-up"
-  | "longer-term"
-  | "lower-spending";
+  "close-cards" | "clear-loans" | "rate-down" | "rate-up" | "longer-term" | "lower-spending";
 
 /** What changing one thing does to the typical result, biggest gain first. Levers that don't apply are left out. */
 export function borrowingLevers(
